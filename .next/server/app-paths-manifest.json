@@ -1,0 +1,4 @@
+{
+  "/invite/[slug]/page": "app/invite/[slug]/page.js",
+  "/api/track-open/route": "app/api/track-open/route.js"
+}
